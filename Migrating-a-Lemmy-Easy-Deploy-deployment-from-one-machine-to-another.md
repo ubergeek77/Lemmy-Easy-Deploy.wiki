@@ -47,8 +47,8 @@ Copy the entire Lemmy-Easy-Deploy directory via `rsync` or `scp` to the new host
 rsync -arzvh Lemmy-Easy-Deploy/* user@newhostip:/path/Lemmy-Easy-Deploy/
 ```
 
-**On the new host:**
-
+On the new host:
+---
 * Ensure that the `live` directory in the `Lemmy-Easy-Deploy` directory is moved over from the old server properly and contains the same files. 
 * Run `./deploy.sh` in the `Lemmy-Easy-Deploy` directory. 
   * The script will begin to deploy the docker containers for Lemmy. 
